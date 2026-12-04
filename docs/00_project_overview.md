@@ -10,8 +10,6 @@ A camera is optional. When included, it can provide a visual reference image and
 
 ## Research model
 
-The research model is:
-
 ```text
 Microphone array
         ↓
@@ -19,7 +17,7 @@ Acoustic direction / intensity / echo data
 
 IMU + barometer
         ↓
-Drone motion and orientation
+Motion and orientation
 
 Optional distance sensors
         ↓
@@ -34,15 +32,26 @@ Fusion algorithm
 2D or 3D spatial map
 ```
 
+## Theoretical focus
+
+This repository is theoretical. It focuses on explaining:
+
+- How sound travels and reflects.
+- How microphone arrays estimate sound direction.
+- How emitted pulses and echoes can indicate distance.
+- How motion sensors place measurements in a shared map.
+- How uncertainty affects mapping quality.
+- How a camera can optionally improve interpretation.
+
 ## Relationship to Horizon
 
 This is an extension of the Horizon autonomous UAV project.
 
-Horizon is the UAV platform being developed for autonomous mapping and environmental data collection. This repository is a separate research model that investigates the acoustic-visual mapping concept before it is integrated into a flying platform.
+Horizon is the UAV platform being developed for autonomous mapping and environmental data collection. This repository is a separate theoretical research model that investigates the acoustic-visual mapping concept before it is integrated into a flying platform.
 
 ## Current status
 
-This project is in the research and prototyping stage. It is not yet a complete, flight-proven autonomous mapping system.
+This project is theoretical and under development. It is not a complete, flight-proven autonomous mapping system.
 
 ## Non-goals
 
