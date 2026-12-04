@@ -7,7 +7,7 @@ Sound travels as a pressure wave. In air, its speed is affected mainly by temper
 For a theoretical model, assume:
 
 \[
-c = 343 \text{ m/s}
+c = 343 { m/s}
 \]
 
 at room temperature unless otherwise stated.
