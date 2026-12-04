@@ -1,10 +1,10 @@
 # Acoustic-Visual Mapping Research
 
-**Acoustic-Visual Mapping Research** is a research project investigating whether low-cost acoustic, inertial, and distance sensors can be fused to estimate the structure of an area within a limited range.
+**Acoustic-Visual Mapping Research** is a theoretical research project investigating whether low-cost acoustic, inertial, and distance sensors can be fused to estimate the structure of an area within a limited range.
 
-The project explores both passive acoustic localization and active acoustic echo mapping. A camera is optional: it may be used later to provide visual context or overlay acoustic information onto images, but it is not required for the core acoustic mapping concept.
+The project explores passive acoustic localization, active acoustic echo mapping, microphone-array theory, sensor fusion, uncertainty modeling, and spatial mapping. A camera is optional: it may later provide visual context or allow acoustic information to be overlaid on images, but it is not required for the core acoustic mapping concept.
 
-This project is an extension of the **Horizon** autonomous UAV project and is intended as a research model rather than a production-ready mapping system.
+This project is an extension of the **Horizon** autonomous UAV project and is a **research model**, not a completed hardware system or production-ready mapping product.
 
 ## Research goal
 
@@ -20,37 +20,47 @@ Investigate whether multiple low-cost sensors can produce a useful spatial map o
 
 ## Scope
 
-The project focuses on:
+This repository focuses on:
 
-- Acoustic source localization
-- Acoustic echo-based distance estimation
-- Microphone-array beamforming
+- Acoustic propagation and reflection theory
+- Time-of-flight, time-difference-of-arrival, and direction-of-arrival
+- Microphone-array and beamforming theory
+- Active acoustic echo mapping
+- Room acoustics and reverberation
 - Sensor fusion and pose estimation
-- 2D occupancy or reflector mapping
-- Confidence and uncertainty visualization
+- Occupancy, reflector, and probabilistic mapping
+- Uncertainty and confidence modeling
 - Optional camera-based acoustic overlays
+- UAV-specific acoustic challenges
 
 ## Status
 
-**Research and prototyping stage.**  
-The system is not yet a complete, flight-proven autonomous mapping platform.
+**Theoretical research and concept-development stage.**
+
+No hardware has been built or flight-tested for this specific research model. The repository documents the theory, proposed architecture, mathematical models, simulation concepts, and future experimental plan.
 
 ## Relationship to Horizon
 
-This repository extends the Horizon autonomous UAV project. Horizon provides the potential UAV platform and flight-system context, while this repository focuses on the acoustic-visual mapping research model, algorithms, experiments, and analysis.
+This project is an extension of the Horizon autonomous UAV project.
+
+Horizon is the UAV platform being developed for autonomous mapping and environmental data collection. This repository is a separate theoretical research model that investigates acoustic-visual mapping before any integration into a flying platform.
 
 ## Repository structure
 
 | Folder | Purpose |
 |---|---|
-| `docs/` | Research notes, architecture, methods, experiment plans, and references |
-| `src/` | Reusable Python source code |
-| `notebooks/` | Experimental analysis and visualization |
-| `scripts/` | Runnable experiment and data-processing scripts |
-| `tests/` | Unit and integration tests |
-| `data/` | Small sample data, data documentation, and dataset links |
-| `results/` | Generated figures, maps, logs, and experiment outputs |
-| `hardware/` | Microphone-array layout, emitter design, wiring, and CAD |
+| `docs/` | Main research documentation and explanations |
+| `theory/` | Fundamental theory: acoustics, arrays, filters, fusion, and mapping |
+| `concepts/` | Concept explanations and system-design ideas |
+| `models/` | Mathematical and conceptual system models |
+| `notebooks/` | Future simulations and visual explanations |
+| `simulations/` | Simulation design notes and model definitions |
+| `references/` | Papers, notes, and reading list |
+| `results/` | Future simulation outputs, figures, and maps |
+
+## Important limitation
+
+Acoustic data does not directly create photographic imagery. It can produce a spatial map of sound sources, echoes, reflections, or estimated surfaces. A camera, when included, provides visual context and can display acoustic information as an overlay.
 
 ## License
 
